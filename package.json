@@ -1,0 +1,29 @@
+{
+  "name": "go-dict",
+  "version": "1.0.0",
+  "description": "A small Go library for English word phonetics with audio URLs and Chinese meanings, using Youdao with a dictionaryapi.dev fallback.",
+  "private": true,
+  "scripts": {
+    "test": "go test ./...",
+    "release": "release-it"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afeiship/go-dict.git"
+  },
+  "keywords": [
+    "golang",
+    "dictionary",
+    "phonetics",
+    "youdao",
+    "english",
+    "library"
+  ],
+  "author": "afeiship",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/afeiship/go-dict/issues"
+  },
+  "homepage": "https://github.com/afeiship/go-dict#readme"
+}
