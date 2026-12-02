@@ -17,7 +17,8 @@
     "phonetics",
     "youdao",
     "english",
-    "library"
+    "library",
+    "audio"
   ],
   "author": "afeiship",
   "license": "MIT",
